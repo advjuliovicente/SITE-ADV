@@ -4,7 +4,7 @@ Página única sobre recuperação de redes sociais, em HTML puro, sem build.
 
 - `index.html`: a página inteira (texto, estilo e código)
 - `js/`: GSAP e ScrollTrigger, usados nas animações
-- `fonts/`: Funnel Display e Funnel Sans
+- `fonts/`: Bodoni Moda e Hanken Grotesk
 - `compartilhar.png`: imagem que aparece ao compartilhar o link
 - `vercel.json`: leva os endereços antigos `/contas` e `/voo` para a página principal
 
