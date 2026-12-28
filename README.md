@@ -15,6 +15,6 @@ Instagram. É só trocar o valor e salvar. O WhatsApp vai só com dígitos: 55 +
 ## Observações
 
 O texto segue o Provimento nº 205/2021 do Conselho Federal da OAB: sem promessa
-de resultado e sem menção a gratuidade ou valores. O percentual em destaque se refere aos casos do próprio escritório.
+de resultado e sem menção a valores. A página informa que a consulta é gratuita, por decisão do escritório. O percentual em destaque se refere aos casos do próprio escritório.
 
 Quem configurou o aparelho para reduzir movimento vê a página sem animações.

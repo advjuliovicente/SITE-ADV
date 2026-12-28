@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Vicente Advocacia · Recuperação de redes sociais</title>
-<meta name="description" content="Conta do Instagram, Facebook, TikTok ou YouTube desativada de forma injusta? Exija o perfil de volta e a indenização. Escritório especialista em recuperação de rede social. OAB/SP 514.939.">
+<meta name="description" content="Conta do Instagram, Facebook, TikTok ou YouTube desativada de forma injusta? Exija o perfil de volta e a indenização. Consulta gratuita. Escritório especialista em recuperação de rede social. OAB/SP 514.939.">
 <meta name="theme-color" content="#0a121c">
 <link rel="canonical" href="https://site-adv-pi.vercel.app/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -151,14 +151,30 @@ h2{font-size:clamp(34px,4.5vw,66px);line-height:1.08}h3{font-weight:600}
 .faq details p{padding:0 56px 24px 0;color:var(--quiet);max-width:62ch}
 .end{overflow:clip;background:var(--navy);color:var(--paper)}.end .in{position:relative}.end h2{font-size:clamp(40px,6vw,92px);line-height:1.04;max-width:11em}.end .lede{color:var(--soft)}.end .mono{position:absolute;right:-4vw;bottom:-14%;height:118%;color:#1c344f}
 .ft{background:var(--ink);color:var(--soft);padding:48px var(--side) max(40px,env(safe-area-inset-bottom,0px));font-size:15px}
-.ft .in>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px;padding-bottom:24px;border-bottom:1px solid var(--line)}.ft .brand{color:var(--paper)}
-.ft nav{display:flex;flex-wrap:wrap;gap:2px 24px}.ft nav a{color:var(--paper);font-weight:600;padding:10px 0;text-decoration:none}.ft p{margin-top:20px;max-width:100ch}
 
-/* topo em cápsula, com um fio de luz que percorre a borda */
-.nav>div{position:relative;isolation:isolate;overflow:hidden;border-radius:99px;padding:8px;background:#3b4a59;box-shadow:0 12px 34px rgb(0 0 0/.38)}
-.nav>div::before{content:"";position:absolute;z-index:-2;left:50%;top:50%;width:140%;aspect-ratio:1;translate:-50% -50%;background:conic-gradient(transparent 0 55%,var(--hot) 74%,#fff3d6 82%,var(--hot) 88%,transparent 97%)}
-.mv .nav>div::before{animation:turn 6s linear infinite}@keyframes turn{to{transform:rotate(1turn)}}
-.nav>div::after{content:"";position:absolute;z-index:-1;inset:2px;border-radius:99px;background:linear-gradient(180deg,#213a55,#0e1b2a 62%)}
+/* topo em cápsula: duas luzes correm pela borda, um brilho atravessa o painel e o logo gira como moeda */
+.nav>div{position:relative;isolation:isolate;border-radius:99px;padding:9px;background:none;box-shadow:0 12px 34px rgb(0 0 0/.4)}
+.nav>div::before{content:"";position:absolute;z-index:-2;inset:0;border-radius:99px;box-shadow:0 0 26px 3px rgb(227 200 145/.75);opacity:.35}
+.ring{position:absolute;z-index:-1;inset:0;border-radius:99px;overflow:hidden;background:#4a4433}
+.ring::before{content:"";position:absolute;left:50%;top:50%;width:140%;aspect-ratio:1;translate:-50% -50%;background:conic-gradient(transparent 0 20%,var(--hot) 38%,#fff6de 46%,transparent 50% 70%,var(--hot) 88%,#fff6de 96%,transparent)}
+.ring::after{content:"";position:absolute;inset:3px;border-radius:99px;background:linear-gradient(180deg,#213a55,#0e1b2a 62%)}
+.shn{position:absolute;z-index:-1;inset:3px;border-radius:99px;overflow:hidden}.shn::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgb(236 214 166/.4) 50%,transparent 62%);transform:translateX(-100%)}
+.mv .nav>div::before{animation:halo 1.8s ease-in-out infinite alternate}.mv .ring::before{animation:turn 3.6s linear infinite}.mv .shn::before{animation:pass 3.6s linear infinite}.mv .nav .brand span{animation:coin 5s linear infinite}
+@keyframes turn{to{transform:rotate(1turn)}}@keyframes halo{to{opacity:1}}@keyframes pass{to{transform:translateX(100%)}}
+@keyframes coin{0%,60%{transform:perspective(200px)}70%{transform:perspective(200px) rotateY(90deg)}70.01%{transform:perspective(200px) rotateY(-90deg)}80%{transform:perspective(200px)}90%{transform:perspective(200px) rotateY(90deg)}90.01%{transform:perspective(200px) rotateY(-90deg)}to{transform:perspective(200px)}}
+/* consulta gratuita */
+.free{display:flex;align-items:center;gap:14px;margin-top:20px;font-size:17px;line-height:1.35}.free b{display:block;font-family:var(--title);font-weight:700;font-size:24px;line-height:1.15;color:var(--glow)}
+.free i{flex:none;position:relative;width:14px;height:14px;margin:0 6px;border-radius:50%;background:#5fd38d}.mv .free i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#5fd38d;animation:ping 1.8s ease-out infinite}@keyframes ping{to{transform:scale(3.2);opacity:0}}
+.gift{background:linear-gradient(110deg,#c8a870,#ecd6a6 55%,#c8a870);color:var(--ink);padding:clamp(44px,5vw,72px) var(--side)}.gift .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:26px 48px}
+.gift h2{font-weight:700}.gift p{margin-top:12px;font-size:clamp(17px,1.35vw,20px);max-width:44ch}
+/* contatos no rodapé */
+.ft .top{display:grid;justify-items:center;text-align:center;gap:8px;padding-bottom:30px}.ft .top .mark{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:#fff;color:var(--ink)}.ft .top .mark svg{width:47px}
+.ft .top b{font-family:var(--title);font-weight:600;font-size:32px;line-height:1.1;color:var(--paper);margin-top:8px}
+.net{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:860px;margin-inline:auto}
+.net a{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:22px;text-decoration:none;color:var(--paper);background:linear-gradient(120deg,#182c42,#101d2c);border:1px solid #2c4159;transition:transform .3s var(--ease),border-color .3s}.net a:hover{transform:translateY(-4px);border-color:var(--hot)}
+.net i{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:linear-gradient(140deg,#ecd6a6,#c8a870);color:var(--ink)}.net i svg{width:27px;height:27px}
+.net span{flex:1;font-size:14px;line-height:1.35;color:var(--soft)}.net b{display:block;font-size:17px;font-weight:600;color:var(--paper);overflow-wrap:anywhere}.net .go2{flex:none;width:18px;color:var(--hot)}
+.ft .legal{margin:34px auto 0;padding-top:24px;border-top:1px solid var(--line);max-width:860px;text-align:center;font-size:14px}
 .brand span{background:#fff}.nav .btn{border-radius:99px;min-height:46px;background:linear-gradient(180deg,#e9d3a2,#c8a870)}
 .btn{border-radius:99px}.sit{border-radius:24px}.fly{border-radius:16px}.fly i{border-radius:11px}.cem i{border-radius:22%}
 /* palavras em destaque: a faixa dourada corre por trás do texto */
@@ -190,8 +206,9 @@ h2{font-size:clamp(34px,4.5vw,66px);line-height:1.08}h3{font-weight:600}
 .cem{grid-template-columns:repeat(20,1fr);gap:4px}.scale svg{max-width:290px}
 .track{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*var(--side));padding:0 var(--side) 6px;scroll-padding-left:var(--side);scrollbar-width:none;gap:12px}.track::-webkit-scrollbar{display:none}.sit{flex:0 0 min(290px,78vw);min-height:410px;scroll-snap-align:start}
 .steps{grid-template-columns:minmax(0,1fr)}.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:10px}.steps i{grid-row:1/3}.steps h3{margin-top:4px}}
-@media(max-width:380px){.nav .brand{font-size:16px;gap:8px;margin-right:4px}}
-@media(max-width:600px){.go .btn{width:100%;padding-inline:14px;font-size:17px}.end .mono{opacity:.6}.nav .btn{padding-inline:16px}}
+@media(max-width:380px){.net a{gap:12px}.net b{font-size:15px}.nav .brand{font-size:16px;gap:8px;margin-right:4px}}
+@media(max-width:700px){.net{grid-template-columns:minmax(0,1fr);gap:10px}.net a{padding:13px 16px}}
+@media(max-width:600px){.gift .btn{width:100%}.go .btn{width:100%;padding-inline:14px;font-size:17px}.end .mono{opacity:.6}.nav .btn{padding-inline:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -211,13 +228,14 @@ h2{font-size:clamp(34px,4.5vw,66px);line-height:1.08}h3{font-weight:600}
 <symbol id="bal" viewBox="0 0 24 24"><path d="M12 3v18M7.500 21h9M4 6.500h16M4 6.500 1.500 14h5zM20 6.500 17.500 14h5zM1.500 14a2.500 2.500 0 0 0 5 0M17.500 14a2.500 2.500 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </defs></svg>
 <div id="intro" aria-hidden="true"><i></i><i></i><svg viewBox="0 0 520 552"><use href="#va"/></svg></div>
-<header class="nav"><div><a class="brand" href="#top"><span><svg viewBox="0 0 520 552"><use href="#va"/></svg></span>Vicente Advocacia</a>
+<header class="nav"><div><i class="ring" aria-hidden="true"></i><i class="shn" aria-hidden="true"></i><a class="brand" href="#top"><span><svg viewBox="0 0 520 552"><use href="#va"/></svg></span>Vicente Advocacia</a>
 <a class="l" href="#direitos">Seus direitos</a><a class="l" href="#como">Como funciona</a><a class="l" href="#duvidas">Dúvidas</a><a class="btn" data-wa href="#contato">WhatsApp</a></div></header>
 <main id="top">
 <section class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="in">
 <div><h1 class="tt">Sua conta foi desativada de forma injusta. <em>Exija o perfil de volta e a indenização.</em></h1>
 <p class="lede">A plataforma não pode tirar você do ar sem explicar o motivo. A Justiça pode mandar devolver a conta, fixar multa por dia de atraso e condenar a empresa a pagar danos morais.</p>
 <div class="go"><a class="btn shine" data-wa href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Quero a minha conta de volta</a></div>
+<p class="free"><i></i><span><b>A consulta é gratuita</b>Pode chamar e contar o seu caso.</span></p>
 <p class="facts"><span>Escritório especialista em recuperação de rede social</span><span>OAB/SP 514.939</span></p></div>
 <div class="phone" id="phone" aria-hidden="true"><div class="float"><div class="tilt" id="tilt"><div class="obj" id="obj"><span class="edge" style="transform:translateZ(-12px)"></span><span class="edge" style="transform:translateZ(-6px)"></span><span class="edge" style="transform:translateZ(0px)"></span><span class="edge" style="transform:translateZ(6px)"></span><span class="edge" style="transform:translateZ(12px)"></span><div class="front"><div class="scrs">
       <div class="s s0 on"><div class="pf"><div class="av"><svg viewBox="0 0 24 24"><use href="#user"/></svg></div><div><b>seu.perfil</b><span>Perfil indisponível</span></div></div><div class="gr"><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -231,7 +249,7 @@ h2{font-size:clamp(34px,4.5vw,66px);line-height:1.08}h3{font-weight:600}
 <section class="band stone" id="injusto"><div class="in"><h2 class="tt">Isso é injusto, e você <strong class="hl">não deve aceitar</strong></h2><p class="lede">Toque no que aconteceu com você e fale direto com o escritório.</p><div class="track" id="track"></div></div></section>
 
 <section class="band dark" id="num"><div class="in two"><div><h2 class="tt">O juiz <strong class="hl">deve</strong> mandar devolver a sua conta</h2>
-<p class="pct"><small>mais de</small><b><span id="pct">90</span>%</b></p><p class="lede">dos nossos casos tiveram ordem do juiz para devolver a conta.</p><div class="go"><a class="btn" data-wa href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Quero falar do meu caso</a></div></div>
+<p class="pct"><small>mais de</small><b><span id="pct">90</span>%</b></p><p class="lede">dos nossos casos tiveram ordem do juiz para devolver a conta.</p><div class="go"><a class="btn" data-wa href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Fazer consulta gratuita</a></div></div>
 <div class="cem io" id="cem" aria-hidden="true"></div></div></section>
 
 <section class="band white" id="direitos"><div class="in two"><div class="scale io" aria-hidden="true"><svg viewBox="0 0 520 520"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M260 92v350M190 470h140M210 470c0-18 24-28 50-28s50 10 50 28M246 150h28M250 420h20"/><path d="M160 490h200"/><g id="beam"><path d="M70 112c70-26 130 14 190-8 60 22 120-18 190 8"/><circle cx="260" cy="92" r="14" fill="var(--hot)"/><g class="pan" id="panl"><path d="M70 112 14 268M70 112l56 156"/><path d="M4 268h132c-6 40-34 56-66 56S10 308 4 268z" fill="var(--lilac)"/><g transform="translate(43 196) scale(.104)" fill="currentColor" stroke="none"><use href="#va" width="520" height="552"/></g></g><g class="pan" id="panr"><path d="M450 112l-56 156M450 112l56 156"/><path d="M384 268h132c-6 40-34 56-66 56s-60-16-66-56z" fill="var(--hot)"/></g></g></g></svg></div>
@@ -240,34 +258,38 @@ h2{font-size:clamp(34px,4.5vw,66px);line-height:1.08}h3{font-weight:600}
 <li class="rv"><h3>Indenização por danos morais</h3><p>Perder o perfil sem motivo não é um simples aborrecimento. A empresa responde pela falha no serviço.</p></li>
 <li class="rv"><h3>Multa por dia de atraso</h3><p>Se a plataforma descumprir a ordem do juiz, a multa diária é devida a você.</p></li>
 <li class="rv"><h3>O dinheiro que você deixou de ganhar</h3><p>Se o perfil era o seu trabalho, dá para cobrar o prejuízo comprovado.</p></li></ul>
-<div class="go"><a class="btn k" data-wa href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Quero exigir os meus direitos</a></div></div></div></section>
+<div class="go"><a class="btn k" data-wa href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Fazer consulta gratuita</a></div></div></div></section>
 
 <section class="band stone" id="como"><div class="in"><h2 class="tt">Você resolve tudo pelo celular</h2><ol class="steps">
-<li class="rv"><i>1</i><h3>Chame no WhatsApp</h3><p>Conte o que aconteceu e mande o print da desativação.</p></li>
+<li class="rv"><i>1</i><h3>Chame no WhatsApp</h3><p>A consulta é gratuita. Conte o que aconteceu e mande o print da desativação.</p></li>
 <li class="rv" style="--d:1"><i>2</i><h3>Analisamos o seu caso</h3><p>Você recebe uma resposta clara sobre o que dá para pedir.</p></li>
 <li class="rv" style="--d:2"><i>3</i><h3>Entramos com a ação</h3><p>Você assina pelo gov.br e acompanha tudo de casa, em qualquer lugar do Brasil.</p></li></ol></div></section>
+
+<section class="gift" id="gratuita"><div class="in"><div><h2 class="tt">A consulta é gratuita. Pode chamar.</h2><p>Conte o que aconteceu com a sua conta e saiba o que dá para exigir, sem pagar nada pela consulta.</p></div><a class="btn k shine" data-wa href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a></div></section>
 
 <section class="band dark" id="confira"><div class="in two"><button type="button" class="cardw io" id="card" aria-label="Virar o cartão do escritório"><span class="card"><span class="cs"><svg class="big" viewBox="0 0 520 552" aria-hidden="true"><use href="#va"/></svg><b>Vicente<br>Advocacia</b><span class="bt">Inscrição na OAB<b>SP 514.939</b></span></span><span class="cs v"><b>Confira esta inscrição<br>em cna.oab.org.br</b><span class="bt">Quem não aparece no cadastro<br>da OAB não é advogado.</span></span></span></button>
 <div><h2 class="tt">Fale com um advogado de verdade</h2><p class="lede">Golpistas também prometem recuperar conta. Confira a nossa inscrição na OAB antes de contratar.</p><div class="links"><a class="btn line" href="https://cna.oab.org.br/" target="_blank" rel="noopener">Conferir na OAB</a><a class="btn line" href="https://www.jus.br" target="_blank" rel="noopener">Já sou cliente</a></div></div></div></section>
 
 <section class="band white" id="duvidas"><div class="in faq"><h2 class="tt">Dúvidas frequentes</h2><div>
+<details><summary>A consulta é paga?</summary><p>Não, a consulta é gratuita. Você conta o que aconteceu, entende o que dá para pedir e só depois decide se quer seguir com a ação.</p></details>
 <details><summary>Perdi o e-mail da conta. Ainda dá para pedir?</summary><p>Dá. A titularidade também se prova por notas de anúncios, faturamento, publicações, aparelho usado e registros da própria plataforma.</p></details>
 <details><summary>Quanto tempo leva?</summary><p>Depende do caso e do tribunal. O pedido de urgência costuma ser apreciado antes do resto do processo.</p></details>
 <details><summary>Devo criar outro perfil enquanto isso?</summary><p>Em geral, não. A plataforma pode tratar a conta nova como outra violação, e isso atrapalha o pedido.</p></details>
 <details><summary>Preciso ir até o escritório?</summary><p>Não. O atendimento é online, e o contrato é assinado pelo gov.br.</p></details></div></div></section>
 
-<section class="band end" id="contato"><svg class="mono" viewBox="0 0 520 552" aria-hidden="true"><use href="#va"/></svg><div class="in"><h2 class="tt">Não deixe a plataforma ficar com o que é seu</h2><p class="lede">Mande uma mensagem agora com o print da desativação. Quanto antes você agir, mais fácil é reunir as provas.</p><div class="go"><a class="btn shine" data-wa href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Falar agora no WhatsApp</a></div></div></section>
+<section class="band end" id="contato"><svg class="mono" viewBox="0 0 520 552" aria-hidden="true"><use href="#va"/></svg><div class="in"><h2 class="tt">Não deixe a plataforma ficar com o que é seu</h2><p class="lede">A consulta é gratuita. Mande uma mensagem agora com o print da desativação. Quanto antes você agir, mais fácil é reunir as provas.</p><div class="go"><a class="btn shine" data-wa href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Falar agora no WhatsApp</a></div></div></section>
 </main>
-<footer class="ft"><div class="in"><div><a class="brand" href="#top"><span><svg viewBox="0 0 520 552"><use href="#va"/></svg></span>Vicente Advocacia</a><nav aria-label="Rodapé"><a data-wa data-tel href="#"></a><a data-ig href="#"></a><a data-mail href="#">E-mail</a><a href="https://cna.oab.org.br/" target="_blank" rel="noopener">OAB/SP 514.939</a></nav></div>
-<p>Conteúdo informativo. Cada caso é analisado individualmente e resultados anteriores não garantem o resultado de novos casos. As marcas citadas pertencem a seus titulares e identificam apenas o tipo de conflito. O escritório não tem vínculo com as plataformas.</p></div></footer>
+<footer class="ft"><div class="in"><div class="top"><span class="mark"><svg viewBox="0 0 520 552" aria-hidden="true"><use href="#va"/></svg></span><b>Vicente Advocacia</b><span>Recuperação de redes sociais em todo o Brasil</span></div>
+<nav class="net" aria-label="Contatos"><a data-wa href="#"><i><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></i><span>WhatsApp<b data-tel></b></span><svg class="go2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a data-ig href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></i><span>Instagram<b data-igt></b></span><svg class="go2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a data-mail href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/></svg></i><span>E-mail<b data-mailt></b></span><svg class="go2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="https://cna.oab.org.br/" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#bal"/></svg></i><span>Inscrição na OAB<b>SP 514.939</b></span><svg class="go2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+<p class="legal">Conteúdo informativo. Cada caso é analisado individualmente e resultados anteriores não garantem o resultado de novos casos. As marcas citadas pertencem a seus titulares e identificam apenas o tipo de conflito. O escritório não tem vínculo com as plataformas.</p></div></footer>
 <script>
 /* ============ TROQUE AQUI OS SEUS DADOS ============ */
 const CONFIG={
   whatsapp:"5511947074589",          // só números: 55 + DDD + número
   telefone:"(11) 94707-4589",        // como aparece na tela
-  email:"adv.juliovicente@gmail.com",
+  email:"advjuliovicente@gmail.com",
   instagram:"vicenteadv_",
-  mensagem:"Olá! Minha conta foi desativada de forma injusta e quero ela de volta."
+  mensagem:"Olá! Minha conta foi desativada de forma injusta e quero ela de volta. Gostaria de fazer a consulta gratuita."
 };
 /* =================================================== */
 {
@@ -281,7 +303,7 @@ const S=[
 $('#track').innerHTML=S.map(([t,d,m,a],n)=>`<a class="sit" style="--n:${n}" data-m="${m}" href="#contato"><svg class="art" viewBox="0 0 200 200" aria-hidden="true">${a}</svg><h3>${t}</h3><p>${d}</p><b><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Foi o meu caso</b></a>`).join('');
 $$('.sit').forEach(a=>link(a,wa('Olá! '+a.dataset.m+' Quero saber o que posso exigir.')));
 $$('[data-wa]').forEach(a=>link(a,wa(CONFIG.mensagem)));$$('[data-mail]').forEach(a=>a.href='mailto:'+CONFIG.email);
-$$('[data-tel]').forEach(a=>a.textContent=CONFIG.telefone);$$('[data-ig]').forEach(a=>{link(a,'https://instagram.com/'+CONFIG.instagram);a.textContent='@'+CONFIG.instagram});
+$$('[data-tel]').forEach(a=>a.textContent=CONFIG.telefone);$$('[data-ig]').forEach(a=>{link(a,'https://instagram.com/'+CONFIG.instagram)});$$('[data-igt]').forEach(a=>a.textContent='@'+CONFIG.instagram);$$('[data-mailt]').forEach(a=>a.textContent=CONFIG.email);
 $('#cem').innerHTML=Array.from({length:100},(_,i)=>`<i style="--i:${i}"${i>90?' class="n"':''}></i>`).join('');
 {let r=0;$('#card').onclick=()=>{r+=180;$('.card').style.setProperty('--r',r+'deg')}}
 
