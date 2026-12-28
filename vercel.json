@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/contas", "destination": "/", "permanent": false },
+    { "source": "/contas/", "destination": "/", "permanent": false },
+    { "source": "/voo", "destination": "/", "permanent": false },
+    { "source": "/voo/", "destination": "/", "permanent": false }
+  ]
+}
